@@ -71,7 +71,7 @@ impl From<(isize, isize)> for Interval {
 
 #[derive(Debug, Clone, Default, PartialEq, Eq)]
 pub struct Intervals {
-    intervals: Vec<Interval>,
+    pub intervals: Vec<Interval>,
 }
 
 impl Intervals {
